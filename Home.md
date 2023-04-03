@@ -1,0 +1,1 @@
+Full documentation for the Intune Android App Wrapping Tool is available on [Microsoft Learn](https://learn.microsoft.com/mem/intune/developer/app-wrapper-prepare-android).
