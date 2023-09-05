@@ -20,7 +20,7 @@ See [Fulfill the prerequisites for using the App Wrapping Tool](https://learn.mi
 
 ## Issues During App Installation
 
-### "There was a problem parsing app package" on App Installation
+### "There was a problem parsing app package", "App not installed as package appears to be invalid." or similar on App Installation
 
 **Repro Steps**
 
@@ -35,7 +35,7 @@ See [Fulfill the prerequisites for using the App Wrapping Tool](https://learn.mi
 
 **Resolution** 
 
-Confirm your app was properly signed after wrapping and prior to uploading to Intune.
+Confirm your app was properly zipaligned and signed after wrapping and prior to uploading to Intune.
 While Google Play verifies signing prior to upload, Intune does not employ such a mechanism.
 As a result, the app can be uploaded without proper signing, which results in an `.apk` that cannot be installed on the device.
 
